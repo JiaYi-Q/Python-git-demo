@@ -1,0 +1,2 @@
+# Project dependencies. Install with: pip3 install -r requirements.txt
+# example: requests==2.31.0
